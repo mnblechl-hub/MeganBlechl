@@ -71,3 +71,17 @@ This refinement is local only. When ready to publish, use the existing repositor
 Replaced the website résumé with the newly supplied DOCX and regenerated the four-page PDF through Word. The supplied file still contained one “multidisciplinary deployment team” reference in Selected Career Impact; corrected it in the website copy to “deployment team”. Other multidisciplinary references describe separate engagement/workstream experience and were retained.
 
 The original source file in the Resumes folder was not modified. The website download filename and URL are unchanged. The replacement ZIP now contains the corrected DOCX and regenerated PDF.
+
+## Confirmed employment title correction
+
+Updated the 2021–2025 title to Senior Consulting Manager / Consulting Technical Manager, using the confirmed official title. Checked website text and metadata for the superseded title. Corrected the downloadable DOCX and regenerated its PDF with the same filenames and download link.
+
+The original DOCX in the Resumes folder still uses the earlier title and was left unchanged. The website copies now reflect the confirmed title. No LinkedIn profile edits were made.
+
+## Latest supplied résumé replacement
+
+Replaced the website DOCX with the latest supplied file exactly, verified by SHA-256, and regenerated its PDF through Word. Existing filenames and the website download link are unchanged. This replacement supersedes prior edits to the downloadable document.
+
+The new source uses the confirmed Consulting Technical Manager title. It also lists Consulting Manager / Principal Consultant for 2016–2021 and again describes deployment teams as multidisciplinary. Those source contents were preserved as supplied; the website page wording was not changed by this résumé-only replacement. The page still uses the previously confirmed deployment-team wording and Consulting Manager / Senior Consultant title, so these differences should be reviewed for consistency.
+
+No changes were pushed or published by this replacement operation.
