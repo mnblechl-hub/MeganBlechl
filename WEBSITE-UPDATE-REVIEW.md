@@ -136,3 +136,9 @@ The temporary preview server and isolated keyboard-test browser were stopped aft
 ## Review
 
 Open the local index.html or extract the complete ZIP to review. The original public URL and download filename are preserved. Publication and repository cleanup remain subject to your explicit instruction.
+
+## Final readability refinements
+
+Split the 2021–2025 Oracle description into three paragraphs covering delivery/people leadership, strategic/commercial advisory, and enterprise implementation. Retained all wording, responsibilities and the separate global knowledge expansion.
+
+Replaced the two Contact paragraphs with the supplied concise Brisbane/opportunities and within-and-beyond-healthcare wording. Heading, email, LinkedIn, styling and résumé remain unchanged. Refreshed the complete replacement ZIP.
