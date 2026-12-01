@@ -1,87 +1,138 @@
-# Targeted portfolio refinement
+# Final portfolio alignment and QA
 
-Prepared locally on 1 December 2026 against the current published site. This round has not been committed, pushed or deployed.
+Prepared on 1 December 2026 using the latest approved Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.docx and the final update brief. No repository files or history were deleted, and no commit, push or deployment command was performed by the assistant during this update.
 
-## Complete files
+## Complete deliverables
 
-The replacement package contains complete index.html, styles.css and script.js files, plus the unchanged approved résumé DOCX and PDF. Only index.html required implementation changes. CSS and JavaScript are unchanged.
+- Complete updated index.html
+- Existing styles.css and script.js, unchanged because no implementation changes were necessary
+- Regenerated four-page Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.pdf
+- Complete package: documents/website-update-20261201.zip
 
-## Changes
+The ZIP contains the three complete website files and the approved PDF. It excludes the editable Word document, obsolete résumés, backups, browser profiles and QA artefacts.
 
-- Preserved Senior Digital Transformation & Delivery Leader, the existing hero headline, metadata positioning and visible Industry & Domain Experience panel
-- Removed the explicit “not secured revenue” explanation; $1M+ remains clearly labelled potential expansion
-- Strengthened the first-in-country Oracle Health–SAP case to describe generating more than 3,000 contracted consulting hours and establishing a strategic regional reference implementation
-- Strengthened the regulatory case to describe directing a deployment team of 30+, introducing a repeatable approach and reducing typical implementation timelines from 12–24 months to approximately four months
-- Removed the Canadian project’s defensive accountability paragraph; retained its consulting, integration and coordination responsibilities
-- Replaced the platform-configuration disclaimer with positive descriptions of integration expertise, connected workflows and implementation activities
-- Expanded the 2021–2025 role within the existing timeline format to include resource forecasting, allocation, consultant utilisation, Implementation Planning Studies, executive advisory, commercial scoping, delivery estimates, proposals, Statements of Work, change requests and project recovery
-- Retained the separate expandable Global Product & Solution Knowledge Leadership subsection
-- Removed Women in Digital Health Leadership from the employment timeline and retained it under professional development
-- Retained the seven professional capability categories and added Stakeholder Engagement & Change Enablement as the eighth, using the existing responsive card layout
-- Removed repeated engagement counts and team/community metrics where the homepage already establishes scale; shortened the Contact section’s repeated domain description
-- Refined the AI-assisted development story to emphasise practical experimentation, learning, troubleshooting and turning unfamiliar technology into a usable outcome
-- Preserved Australian English, navigation destinations, email and LinkedIn links, expandable sections, design, colours, typography and responsive CSS
+## Changes made
 
-## Zero-defect claim
+- Aligned the five Oracle titles and individual year ranges, including Consulting Technical Manager, Principal Consultant and Team Lead / Solution Architect
+- Retained the senior digital transformation title, hero headline, supporting capabilities, five metric tiles and industry-neutral positioning
+- Aligned the 30+ tile and regulatory case with the latest résumé's multidisciplinary deployment-team terminology, separately from 20+ engagement teams
+- Retained all six impact cards and their financial, implementation, traceability and automation evidence
+- Changed the implant integration attribution to the supplied Co-designed description
+- Preserved potential expansion wording without adding a secured-revenue disclaimer
+- Strengthened the recovery project's confirmed original-budget and completion-timeline outcome
+- Used the exact scoped 16-week outcome: zero defects in my solution area at go-live
+- Reworked the three leadership pillars into personal philosophy rather than repeated responsibility lists
+- Strengthened the senior Oracle role across consulting delivery, direct reports, team leadership, resource management, advisory, workshops, proof-of-concept delivery, commercial contributions, workstreams, recovery and practice development
+- Retained the separate Global Product & Solution Knowledge Leadership expansion, including a community across 10+ countries, Perioperative and Clinical Inventory Management
+- Expanded the 2016–2021 scope concisely to include international implementation, regulatory standardisation, multi-million-dollar clinical initiatives, market entry and commercial contribution
+- Retained individual earlier roles, reusable global consulting resources and the internal innovation award
+- Kept Salesforce deployment within the Lesaffre Account Manager role and refined the Administrative Assistant description
+- Retained the eight distinct professional capabilities and separate six-label Industry & Domain Experience section
+- Aligned the expandable technical knowledge content while retaining platform and integration distinctions
+- Reordered credentials to the requested sequence: Master of Science, Bachelor of Business Administration, CHIA, Women in Digital Health Leadership Program, BPMN professional development
+- Retained the international panel, established geography and AI-assisted website-development story unchanged
+- Kept Contact concise while adding business analysis, business/operational transformation and openness to permanent and contract opportunities across industries
+- Regenerated the approved PDF under its existing filename, preserving the working download link
 
-Retained “zero defects in my solution area at go-live” for the 16-week implementation. You previously confirmed it was the same specific engagement. The claim remains limited to your solution area rather than the whole implementation.
+## Comparison with the latest approved résumé
 
-## Résumé and repository review
+| Area | Alignment |
+| --- | --- |
+| Professional identity | Same senior transformation/delivery identity; healthcare remains the primary specialisation |
+| Career titles | Confirmed Consulting Technical Manager and Principal Consultant titles used consistently |
+| Earlier progression | Individual dates retained from your confirmations; the résumé groups 2011–2016 |
+| Consulting scope | Seven concurrent engagements, up to 10 direct reports, engagement teams of 20+ and separate deployment teams of 30+ |
+| Commercial outcomes | $200K proof of concept, $1M+ potential across 16 HHS, 3,000+ contracted hours; no invented revenue or P&L responsibility |
+| Traceability | Collaborative Co-designed attribution and up-to-72-hours to near-real-time improvement |
+| Process automation | Website retains the previously confirmed identification, concept, approval and championing contribution and 16+ hours saved per site |
+| Accelerated implementation | 16 weeks with zero defects specifically in your solution area at go-live |
+| Recovery | Original budget and completion timeline retained |
+| Global knowledge leadership | Community spanning 10+ countries and both named solution areas |
+| Lesaffre | PeopleSoft business-user experience and Salesforce during Account Manager role |
+| Technical depth | Direct Oracle Health expertise and integrations with ERP and patient administration platforms, plus data/method/tool knowledge |
+| Credentials | Exact requested degree, certification and development order; BPMN is not presented as certification |
+| Current employment | Apple remains in the PDF and is excluded from the website timeline |
+| Experience-year count | Preserved in the approved résumé; omitted from website text as requested |
+| Capability grouping | Website keeps the eight approved categories; the résumé groups some of these capabilities |
+| Personal narrative | Leadership philosophy and AI-learning story complement the résumé rather than repeat it |
 
-The download still points to Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.pdf. Neither this PDF nor the source DOCX was changed.
+The latest source includes the requested titles, co-design attribution, engagement-team size, zero-defect scope, recovery outcome, Salesforce timing and credential order. These were verified in text extracted from the exported PDF. No unresolved factual inconsistencies were identified.
 
-A fresh read of the public repository’s main tree found only the approved current DOCX and PDF, with no older résumé files in that tree. No repository documents were deleted in this refinement.
+The latest final brief explicitly uses multidisciplinary deployment teams of 30+, superseding earlier deployment-team-only wording. That terminology is now consistent with the supplied résumé.
 
-The following older versions remain relevant for historical review and are also backed up locally in the ignored documents/retired-resumes-20261201 folder:
+## Repository and document review
 
-- Megan_Blechl_Master_Consulting_Technology_Strategy_Detailed.docx
-- Megan_Blechl_Technology_Transformation_Resume.docx
-- Megan_Blechl_Resume_Technology_Transformation_Leader.docx
-- Megan_Blechl_Resume_Technology_Transformation_Leader.pdf
+A current read of the public main tree found:
 
-They contain older positioning and contact information; one older DOCX links to /ProjectResume/. They are not needed for the current site. Earlier removal from the main tree does not remove historical versions from repository history. Historical cleanup is flagged for review only; no history changes were made.
+- The approved résumé DOCX and PDF
+- index.html, styles.css and script.js
+- WEBSITE-UPDATE-REVIEW.md
+- An SVG asset and .gitignore
 
-## Validation
+No older résumé files are present in the current main tree. Nothing was deleted in this update.
 
-- Passed 223 automated browser checks at widths of 320, 375, 390, 680, 768, 900, 1024, 1100, 1280, 1440 and 1920 CSS pixels
-- Confirmed no horizontal page overflow, including expanded project, career, platform and About sections
-- Tested mobile/tablet navigation opening, closing, anchor selection, Escape dismissal and focus return
-- Confirmed internal anchor targets, unique IDs, one main heading, six impact cases, four projects, eight capability cards and six visible domain labels
-- Verified WIDHL appears in professional development and not the employment timeline
-- Retained skip link, visible focus styles, semantic headings, native keyboard-operable details and reduced-motion support
-- Checked eight representative text/background combinations at 4.5:1 or better; this is a targeted accessibility review, not full assistive-technology certification
-- Reviewed desktop and mobile screenshots of the revised expertise cards and industry section
-- Local HTTP tests returned 200 for the page, stylesheet and script
-- Downloaded the résumé through the local HTTP server and verified its hash matches the approved PDF exactly
-- Checked the existing email destination and both LinkedIn links; email delivery was not attempted
-- LinkedIn returned an automated-access block (HTTP 999), so independent profile availability could not be confirmed
-- Passed HTML nesting, local-resource, prohibited-content and git whitespace checks
-- No Apple employment, individual client names, prohibited terminology or unsupported qualifications were added to page content
+Recommended cleanup for your review:
 
-The temporary local HTTP server has been stopped. The page can be opened directly from the local index.html.
+1. The editable DOCX is already tracked publicly; a PDF is sufficient for the site's download. Consider removing the DOCX from the public repository after approval. No additional editable document was added; its existing website copy was kept consistent with the approved source
+2. WEBSITE-UPDATE-REVIEW.md is an internal handover/audit file and is not needed to serve the public portfolio. Consider keeping this outside the public repository after approval
+3. Earlier résumé versions remain relevant to historical review: Megan_Blechl_Master_Consulting_Technology_Strategy_Detailed.docx, Megan_Blechl_Technology_Transformation_Resume.docx, and the Technology Transformation Leader DOCX/PDF. They are absent from the current main tree; historical cleanup would require separate explicit approval
 
-## Review and future publication
+The current approved PDF intentionally contains the supplied résumé's contact information and Apple employment. No individual client names, excluded job, unsupported qualification or new personal contact details were added to website page content. The original Word file in the Resumes folder was not modified.
 
-Open the local index.html or extract documents/website-update-20261201.zip to review the complete site. The package excludes QA files, browser profiles, obsolete résumés and backups.
+## Tests completed
 
-This refinement is local only. When ready to publish, use the existing repository and its established GitHub Pages publishing source; no new hosting setup or dependencies are needed.
+### Responsive layouts and interactions
 
-## Updated résumé replacement
+Passed 238 automated Chrome browser checks across 320, 375, 390, 680, 768, 900, 1024, 1100, 1280, 1440 and 1920 CSS-pixel widths.
 
-Replaced the website résumé with the newly supplied DOCX and regenerated the four-page PDF through Word. The supplied file still contained one “multidisciplinary deployment team” reference in Selected Career Impact; corrected it in the website copy to “deployment team”. Other multidisciplinary references describe separate engagement/workstream experience and were retained.
+Checked:
 
-The original source file in the Resumes folder was not modified. The website download filename and URL are unchanged. The replacement ZIP now contains the corrected DOCX and regenerated PDF.
+- No horizontal overflow, including expanded project, career, technical and About sections
+- Mobile/tablet menu opening, closing, anchor selection and ARIA expanded state
+- Desktop navigation visibility
+- Native expandable sections and initially collapsed technical knowledge
+- Internal anchor targets and unique IDs
+- Exact employment titles, metric counts, capability categories, domain labels and credential order
+- Co-design, recovery, zero-defect scope and global knowledge leadership content
+- Industry-neutral browser title and matching Open Graph/social titles
+- No excluded employment, obsolete titles, prohibited terminology or experience-year count in page content
 
-## Confirmed employment title correction
+Reviewed desktop and 390px mobile screenshots of the updated timeline and credentials. The employer/date columns, timeline dots, existing expansion, card system and credential styling remain intact.
 
-Updated the 2021–2025 title to Senior Consulting Manager / Consulting Technical Manager, using the confirmed official title. Checked website text and metadata for the superseded title. Corrected the downloadable DOCX and regenerated its PDF with the same filenames and download link.
+### Keyboard and accessibility
 
-The original DOCX in the Resumes folder still uses the earlier title and was left unchanged. The website copies now reflect the confirmed title. No LinkedIn profile edits were made.
+Passed eight checks using Chrome keyboard input:
 
-## Latest supplied résumé replacement
+- Enter opens the mobile menu
+- Tab reaches Impact
+- Tab reaches Projects
+- Escape closes the menu and restores focus
+- Keyboard focus outline is visible
+- Enter opens a native project expansion
+- Space closes it
+- Enter activates the skip link
 
-Replaced the website DOCX with the latest supplied file exactly, verified by SHA-256, and regenerated its PDF through Word. Existing filenames and the website download link are unchanged. This replacement supersedes prior edits to the downloadable document.
+Eight representative text/background pairs passed 4.5:1 contrast checks. Existing skip link, semantic sections, heading hierarchy, native summary controls, focus styles and reduced-motion support were retained.
 
-The new source uses the confirmed Consulting Technical Manager title. It also lists Consulting Manager / Principal Consultant for 2016–2021 and again describes deployment teams as multidisciplinary. Those source contents were preserved as supplied; the website page wording was not changed by this résumé-only replacement. The page still uses the previously confirmed deployment-team wording and Consulting Manager / Senior Consultant title, so these differences should be reviewed for consistency.
+These were browser/emulated-viewport and targeted accessibility tests. Physical devices and screen-reader combinations were not tested.
 
-No changes were pushed or published by this replacement operation.
+### PDF and links
+
+- Exported from the latest approved DOCX through Microsoft Word
+- PDF has four pages and three link annotations
+- Read back the PDF text and verified all eight requested content conditions, including Apple and credential order
+- Local HTTP page, stylesheet and script returned 200
+- Downloaded PDF hash matches the regenerated approved file exactly
+- Existing email and LinkedIn targets are unchanged; external links retain opener/referrer protections
+- LinkedIn blocked automated retrieval with HTTP 999; profile availability could not be independently verified
+- Email delivery was not attempted
+
+### Source checks
+
+Passed HTML nesting, local-resource, prohibited-content and git whitespace checks. Confirmed CSS and JavaScript unchanged. Compared preserved hero, industry, international and AI-story sections against the existing version.
+
+The temporary preview server and isolated keyboard-test browser were stopped after testing.
+
+## Review
+
+Open the local index.html or extract the complete ZIP to review. The original public URL and download filename are preserved. Publication and repository cleanup remain subject to your explicit instruction.
