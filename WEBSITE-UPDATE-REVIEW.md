@@ -114,3 +114,9 @@ Removed general statements about transferring capabilities or applying experienc
 At your request, restored the earlier career timeline from the existing repository version, including the original Career trajectory heading, concise role descriptions and the 2026 Women in Digital Health Leadership Program graduate entry above Oracle. Removed the added senior-role shading and extra commercial/delivery expansions.
 
 Retained the confirmed role dates, clear seven-engagement/line-management/team-leadership distinctions, industry-neutral professional title, separate core capabilities/domain experience and confirmed international panel. Did not reintroduce the previously excluded alumni collaboration or an experience-year count. PeopleSoft use in the earlier commercial role remains identified as business-user experience.
+
+## Timeline wording clarification
+
+Your screenshot defines the timeline format to retain. Updated wording within existing paragraphs only, keeping the WIDHL entry first, employer/date columns, timeline dots, role-title separators, spacing rules and the single Global knowledge leadership expansion. No HTML elements, classes or CSS were changed in this wording pass; the before/after HTML tag sequences match exactly.
+
+Refreshed the senior-role responsibilities, global community contribution, international consulting scope and earlier implementation/solution design descriptions using the supplied résumé and confirmed portfolio facts. No additional cards, highlights, paragraphs or expandable sections were added.
