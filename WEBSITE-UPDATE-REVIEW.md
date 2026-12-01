@@ -11,7 +11,7 @@ The replacement package contains complete index.html, styles.css and script.js f
 - Preserved Senior Digital Transformation & Delivery Leader, the existing hero headline, metadata positioning and visible Industry & Domain Experience panel
 - Removed the explicit “not secured revenue” explanation; $1M+ remains clearly labelled potential expansion
 - Strengthened the first-in-country Oracle Health–SAP case to describe generating more than 3,000 contracted consulting hours and establishing a strategic regional reference implementation
-- Strengthened the regulatory case to describe directing a multidisciplinary deployment team of 30+, introducing a repeatable approach and reducing typical implementation timelines from 12–24 months to approximately four months
+- Strengthened the regulatory case to describe directing a deployment team of 30+, introducing a repeatable approach and reducing typical implementation timelines from 12–24 months to approximately four months
 - Removed the Canadian project’s defensive accountability paragraph; retained its consulting, integration and coordination responsibilities
 - Replaced the platform-configuration disclaimer with positive descriptions of integration expertise, connected workflows and implementation activities
 - Expanded the 2021–2025 role within the existing timeline format to include resource forecasting, allocation, consultant utilisation, Implementation Planning Studies, executive advisory, commercial scoping, delivery estimates, proposals, Statements of Work, change requests and project recovery
