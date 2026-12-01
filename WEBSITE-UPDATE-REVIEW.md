@@ -1,122 +1,67 @@
-# Professional portfolio website update
+# Targeted portfolio refinement
 
-Updated locally on 1 December 2026 using the supplied final Digital Transformation & Delivery Leader résumé as the primary source. This supersedes the October healthcare-positioning review. No commit, push or publication was performed. Following your confirmation, four outdated résumé files were retired from the site root and preserved in a local ignored backup folder.
+Prepared locally on 1 December 2026 against the current published site. This round has not been committed, pushed or deployed.
 
-## Complete replacement files
+## Complete files
 
-The complete index.html, styles.css and script.js files are updated in the project root. The local package **documents/website-update-20261201.zip** contains the three complete website files plus the approved current résumé in DOCX and PDF formats. It excludes old résumés, browser profiles and audit files. No build tools or external dependencies are required.
+The replacement package contains complete index.html, styles.css and script.js files, plus the unchanged approved résumé DOCX and PDF. Only index.html required implementation changes. CSS and JavaScript are unchanged.
 
-## Material changes and section comparison
+## Changes
 
-| Area | Change |
-| --- | --- |
-| Homepage | Retained the industry-neutral senior digital transformation and delivery title; healthcare and digital health identified separately as the primary industry specialisation |
-| Leadership overview | Removed the unsupported personal quotation and replaced it with descriptive text in the existing card |
-| Metrics | Five résumé-supported measures: 40+ engagements, up to seven concurrent engagements, up to 10 direct reports, 30+ deployment professionals and a consultant community spanning 10+ countries |
-| Career impact | Six achievements aligned to the résumé: proof of concept, consulting delivery, integration, deployment acceleration, traceability and automation |
-| Selected projects | Four expandable examples; moved accelerated implementation, recovery and Canada here and added Australian multi-site EMR work, without duplicating project stories |
-| Leadership | Consolidated four pillars into the three requested strategy/advisory, transformation/delivery and people/capability themes |
-| Career history | Restored the earlier concise timeline, original heading and role presentation, including the 2026 Women in Digital Health Leadership Program entry and Global knowledge leadership expansion |
-| International experience | Added Australia, North America, Europe, the Middle East and the Caribbean, including the Middle East experience you confirmed, and programs spanning up to three years |
-| Core Professional Capabilities | Seven distinct capability cards covering transformation, delivery, business analysis, consulting/advisory, commercial management, people leadership and enterprise systems integration |
-| Industry & Domain Experience | Added a permanently visible panel with the six requested labels; healthcare and digital health explicitly identified as the primary specialisation |
-| Specialist knowledge | Preserved detailed platforms, clinical workflows, supply chain, GS1/UDI and integration knowledge in a separate collapsed panel |
-| Credentials | Retained CHIA and degrees; included the 2026 leadership program and BPMN course as professional development |
-| About this site | Preserved both paragraphs and expandable interaction |
-| Contact | Broadened to cross-industry permanent and contract roles; retained email, LinkedIn and Brisbane |
-| Metadata | Updated title, description and footer; added consistent Open Graph/social descriptions without inventing a sharing image or structured data |
-| Removed | Alumni collaboration remains excluded; the 2026 leadership program is restored in the timeline at your request and retained in credentials; current employment and client names remain excluded from page content |
-| Behaviour | Retained existing anchors; added Projects; improved tablet menu breakpoint, wrapping, contrast and Escape-key menu dismissal |
+- Preserved Senior Digital Transformation & Delivery Leader, the existing hero headline, metadata positioning and visible Industry & Domain Experience panel
+- Removed the explicit “not secured revenue” explanation; $1M+ remains clearly labelled potential expansion
+- Strengthened the first-in-country Oracle Health–SAP case to describe generating more than 3,000 contracted consulting hours and establishing a strategic regional reference implementation
+- Strengthened the regulatory case to describe directing a multidisciplinary deployment team of 30+, introducing a repeatable approach and reducing typical implementation timelines from 12–24 months to approximately four months
+- Removed the Canadian project’s defensive accountability paragraph; retained its consulting, integration and coordination responsibilities
+- Replaced the platform-configuration disclaimer with positive descriptions of integration expertise, connected workflows and implementation activities
+- Expanded the 2021–2025 role within the existing timeline format to include resource forecasting, allocation, consultant utilisation, Implementation Planning Studies, executive advisory, commercial scoping, delivery estimates, proposals, Statements of Work, change requests and project recovery
+- Retained the separate expandable Global Product & Solution Knowledge Leadership subsection
+- Removed Women in Digital Health Leadership from the employment timeline and retained it under professional development
+- Retained the seven professional capability categories and added Stakeholder Engagement & Change Enablement as the eighth, using the existing responsive card layout
+- Removed repeated engagement counts and team/community metrics where the homepage already establishes scale; shortened the Contact section’s repeated domain description
+- Refined the AI-assisted development story to emphasise practical experimentation, learning, troubleshooting and turning unfamiliar technology into a usable outcome
+- Preserved Australian English, navigation destinations, email and LinkedIn links, expandable sections, design, colours, typography and responsive CSS
 
-## Alignment with the final résumé
+## Zero-defect claim
 
-| Résumé evidence | Website treatment |
-| --- | --- |
-| Senior title and supporting capabilities | Used consistently in homepage and branding |
-| Profile experience-year count | Omitted as explicitly requested |
-| More than 40 engagements | Existing 40+ metric retained, now supported by the final résumé |
-| Seven engagements and up to 10 direct reports | Delivery oversight alongside project managers remains distinct from line management |
-| Deployment teams of 30+ and community across 10+ countries | Distinct deployment and knowledge-leadership measures |
-| $200K proof of concept and $1M+ potential across 16 HHS | Secured proof-of-concept work remains distinct from potential expansion; no named client |
-| 3,000+ contracted hours | Described as the integration engagement's scope, without claiming personal sales ownership |
-| Repeatable regulatory implementation | Retained acceleration and quality/compliance evidence; no independent-invention claim |
-| Recall and automation improvements | Retained measurable outcomes with integration/process context |
-| Four selected projects | Each included once in the project section |
-| Multi-million-dollar clinical initiatives | Supported generally by the résumé; no budget assigned to the Canada example because its specific value is not established |
-| Senior management scope | Added discovery, Implementation Planning Studies, decision support, workshops, utilisation, commercial estimates/proposals, recovery and global knowledge leadership |
-| Earlier grouped dates | Existing finer role dates retained and confirmed by you |
-| Platforms and methods | Included iPM, HBCIS, SAP S/4HANA, PeopleSoft, Infor/Lawson, McKesson, HL7, XML, Rhapsody, EDI, SQL, Agile, Waterfall, hybrid delivery, Microsoft 365, Jira, Azure DevOps and Confluence |
-| Specialist boundaries | ERP and patient administration described as integration/connected workflows, not specialist platform configuration |
-| Professional learning | BPMN appears only in professional development; not presented as certification |
-| Excluded information | No current job, new phone number, alumni collaboration or client names added |
+Retained “zero defects in my solution area at go-live” for the 16-week implementation. You previously confirmed it was the same specific engagement. The claim remains limited to your solution area rather than the whole implementation.
 
-## Confirmations received
+## Résumé and repository review
 
-You confirmed Middle East delivery experience, zero defects in your solution area at go-live for the same 16-week implementation, and all the detailed earlier role dates. The Middle East has been added without inventing a country, client or project.
+The download still points to Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.pdf. Neither this PDF nor the source DOCX was changed.
 
-You instructed replacement of the outdated résumés with the supplied version and creation of a PDF. These replace the previous review questions; no factual questions remain outstanding.
+A fresh read of the public repository’s main tree found only the approved current DOCX and PDF, with no older résumé files in that tree. No repository documents were deleted in this refinement.
 
-The final résumé also supports the previously queried 40+ engagement count and general work on multi-million-dollar clinical initiatives.
+The following older versions remain relevant for historical review and are also backed up locally in the ignored documents/retired-resumes-20261201 folder:
 
-## Résumé replacement and PDF
+- Megan_Blechl_Master_Consulting_Technology_Strategy_Detailed.docx
+- Megan_Blechl_Technology_Transformation_Resume.docx
+- Megan_Blechl_Resume_Technology_Transformation_Leader.docx
+- Megan_Blechl_Resume_Technology_Transformation_Leader.pdf
 
-- Copied Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.docx into the site root; its SHA-256 hash matches the supplied source
-- Exported Megan_Blechl_Resume_Digital_Transformation_Delivery_Leader.pdf directly from Microsoft Word, preserving the supplied document's layout
-- Confirmed four pages from Word and four page objects in the PDF, with a valid PDF header
-- Added a Download résumé (PDF) link alongside Explore my impact and Connect on LinkedIn
-- The DOCX and PDF preserve the supplied final résumé, including its contact details and current employment; these have not been added to the website's on-page biography
-- Retired four outdated files from the site root: the Master Consulting Technology Strategy DOCX, Technology Transformation Resume DOCX, Technology Transformation Leader DOCX and paired PDF
-- Preserved local copies in documents/retired-resumes-20261201/, which is ignored by Git
-- No change was made to the original résumé in your Resumes folder
-- This is a local replacement only; the live repository and its existing history remain unchanged until you publish
-## Accessibility, responsiveness and links
+They contain older positioning and contact information; one older DOCX links to /ProjectResume/. They are not needed for the current site. Earlier removal from the main tree does not remove historical versions from repository history. Historical cleanup is flagged for review only; no history changes were made.
 
-- Isolated Chrome validation passed **221 checks** at widths of 320, 375, 390, 680, 768, 900, 1024, 1100, 1280, 1440 and 1920 CSS pixels
-- No horizontal page overflow, including expanded project, career, domain and About content
-- Verified menu opening/closing, ARIA expanded state, anchor dismissal, Escape dismissal and focus return
-- Verified native expandable summaries, collapsed specialist detail, unique IDs and internal anchors
-- Confirmed six impact cases, four projects, seven core capability cards and six visible domain labels, five metrics and protected external links
-- Reviewed full desktop and true 390px mobile screenshots; headings wrap within containers
-- Tested eight representative text/background pairs at 4.5:1 or better; adjusted credential and Contact text colours within the existing palette
-- Retained skip link, focus styles, semantic headings, keyboard controls, reduced-motion support and dynamic copyright year
-- Passed HTML nesting, asset and prohibited-content checks and git diff --check
-- Browser checks used local files; the existing HTTP preview launcher could not start in this restricted environment
-- This was a targeted review, not a full assistive-technology or physical-device certification
+## Validation
 
-All original navigation destinations remain: top, Impact, Leadership, Experience, Expertise, Credentials, Contact and the skip link to main. Projects is new. Email and LinkedIn destinations are unchanged; no additional personal contact information was published.
+- Passed 223 automated browser checks at widths of 320, 375, 390, 680, 768, 900, 1024, 1100, 1280, 1440 and 1920 CSS pixels
+- Confirmed no horizontal page overflow, including expanded project, career, platform and About sections
+- Tested mobile/tablet navigation opening, closing, anchor selection, Escape dismissal and focus return
+- Confirmed internal anchor targets, unique IDs, one main heading, six impact cases, four projects, eight capability cards and six visible domain labels
+- Verified WIDHL appears in professional development and not the employment timeline
+- Retained skip link, visible focus styles, semantic headings, native keyboard-operable details and reduced-motion support
+- Checked eight representative text/background combinations at 4.5:1 or better; this is a targeted accessibility review, not full assistive-technology certification
+- Reviewed desktop and mobile screenshots of the revised expertise cards and industry section
+- Local HTTP tests returned 200 for the page, stylesheet and script
+- Downloaded the résumé through the local HTTP server and verified its hash matches the approved PDF exactly
+- Checked the existing email destination and both LinkedIn links; email delivery was not attempted
+- LinkedIn returned an automated-access block (HTTP 999), so independent profile availability could not be confirmed
+- Passed HTML nesting, local-resource, prohibited-content and git whitespace checks
+- No Apple employment, individual client names, prohibited terminology or unsupported qualifications were added to page content
 
-The GitHub repository was accessible during checking. The live Pages URL could not be retrieved through the browsing tool; LinkedIn blocked automated access. The profile URL was preserved, but profile availability and email delivery could not be independently verified.
+The temporary local HTTP server has been stopped. The page can be opened directly from the local index.html.
 
-## Updating GitHub Pages later
+## Review and future publication
 
-These instructions are for your later use; nothing has been published.
+Open the local index.html or extract documents/website-update-20261201.zip to review the complete site. The package excludes QA files, browser profiles, obsolete résumés and backups.
 
-1. Preview the local index.html and the new résumé PDF in your browser
-2. Extract the ZIP and replace index.html, styles.css and script.js; add the new résumé DOCX and PDF in the repository root
-3. Check the existing publishing source under Settings → Pages and retain the current setup
-4. When ready to publish, commit the reviewed files and the four approved old-résumé removals to that publishing source, or merge them through your normal review process
-5. Check the Pages deployment workflow in Actions, then check the live website on desktop and mobile; refreshed CSS/script version parameters help avoid stale cached assets
-
-GitHub supports branch/folder and Actions deployment. See the [official publishing-source instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-
-Do not upload documents/website-qa-20261201/, its browser profiles, audit files or the original résumé attachment. Do not upload documents/retired-resumes-20261201/. The replacement ZIP contains the three website files and the two current résumé files.
-
-## Positioning refinement
-
-The latest request is reflected in the page, metadata and Contact section. Professional identity remains Senior Digital Transformation & Delivery Leader. The seven core capabilities describe what Megan does; the separate, visible Industry & Domain Experience panel describes the settings in which those capabilities have been applied.
-
-The domain labels are Healthcare & Digital Health, Public Sector Healthcare, Enterprise Technology, ERP Integration, Supply Chain & Inventory, and Regulatory Compliance. Technology and operational domains are not presented as proof of employment in additional industries.
-
-Removed general statements about transferring capabilities or applying experience across industries. Retained actual healthcare delivery evidence, international experience and the documented Lesaffre career history. The supplied résumé DOCX and PDF were not changed by this website wording refinement.
-
-## Timeline restoration
-
-At your request, restored the earlier career timeline from the existing repository version, including the original Career trajectory heading, concise role descriptions and the 2026 Women in Digital Health Leadership Program graduate entry above Oracle. Removed the added senior-role shading and extra commercial/delivery expansions.
-
-Retained the confirmed role dates, clear seven-engagement/line-management/team-leadership distinctions, industry-neutral professional title, separate core capabilities/domain experience and confirmed international panel. Did not reintroduce the previously excluded alumni collaboration or an experience-year count. PeopleSoft use in the earlier commercial role remains identified as business-user experience.
-
-## Timeline wording clarification
-
-Your screenshot defines the timeline format to retain. Updated wording within existing paragraphs only, keeping the WIDHL entry first, employer/date columns, timeline dots, role-title separators, spacing rules and the single Global knowledge leadership expansion. No HTML elements, classes or CSS were changed in this wording pass; the before/after HTML tag sequences match exactly.
-
-Refreshed the senior-role responsibilities, global community contribution, international consulting scope and earlier implementation/solution design descriptions using the supplied résumé and confirmed portfolio facts. No additional cards, highlights, paragraphs or expandable sections were added.
+This refinement is local only. When ready to publish, use the existing repository and its established GitHub Pages publishing source; no new hosting setup or dependencies are needed.
