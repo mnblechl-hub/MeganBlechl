@@ -65,3 +65,9 @@ The temporary local HTTP server has been stopped. The page can be opened directl
 Open the local index.html or extract documents/website-update-20261201.zip to review the complete site. The package excludes QA files, browser profiles, obsolete résumés and backups.
 
 This refinement is local only. When ready to publish, use the existing repository and its established GitHub Pages publishing source; no new hosting setup or dependencies are needed.
+
+## Updated résumé replacement
+
+Replaced the website résumé with the newly supplied DOCX and regenerated the four-page PDF through Word. The supplied file still contained one “multidisciplinary deployment team” reference in Selected Career Impact; corrected it in the website copy to “deployment team”. Other multidisciplinary references describe separate engagement/workstream experience and were retained.
+
+The original source file in the Resumes folder was not modified. The website download filename and URL are unchanged. The replacement ZIP now contains the corrected DOCX and regenerated PDF.
