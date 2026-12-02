@@ -142,3 +142,9 @@ Open the local index.html or extract the complete ZIP to review. The original pu
 Split the 2021–2025 Oracle description into three paragraphs covering delivery/people leadership, strategic/commercial advisory, and enterprise implementation. Retained all wording, responsibilities and the separate global knowledge expansion.
 
 Replaced the two Contact paragraphs with the supplied concise Brisbane/opportunities and within-and-beyond-healthcare wording. Heading, email, LinkedIn, styling and résumé remain unchanged. Refreshed the complete replacement ZIP.
+
+## Deployment-team correction — 2 December 2026
+
+Removed multidisciplinary from all website references to the 30+ deployment team: homepage metric, deployment acceleration case and 2016–2021 role. Retained multidisciplinary engagement teams of 20+ as a separate responsibility.
+
+This latest correction supersedes the previous final brief's deployment-team terminology. The downloadable résumé was not edited by this website correction and may still contain the older deployment-team description.
